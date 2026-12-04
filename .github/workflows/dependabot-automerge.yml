@@ -3,6 +3,8 @@ name: Auto-merge Dependabot PRs
 on:
   pull_request:
     types: [opened, synchronize, reopened]
+  pull_request_target:
+    types: [opened, synchronize, reopened]
 
 permissions:
   contents: write
@@ -12,7 +14,6 @@ jobs:
   dependabot:
     runs-on: ubuntu-latest
     if: github.actor == 'dependabot[bot]'
-
     steps:
       # There is deliberately no "gh pr review --approve" step here: GITHUB_TOKEN
       # must not be able to approve pull requests (SEC §9.2, ORG-WORKFLOW-PR-APPROVAL),

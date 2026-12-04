@@ -1,6 +1,6 @@
 # Artwork
 
-This repository contains artwork and other assets of the NeoNephos Foundation and its projects.
+This repository contains artwork and other assets for NeoNephos Foundation and it's projects and programs.
 
 If you are a chairperson of a committee, ensure that the artwork in this repository relating to your work are up-to-date.
 
@@ -8,7 +8,7 @@ Since this repo represents the "source of truth", some external dependencies may
 
 ## Instructions
 
-Instructions for adding/updating artwork can be found [here](https://github.com/jmertic/artwork-template/blob/main/INSTRUCTIONS.md).
+Instructions for adding/updating artwork can be found [here](https://github.com/linuxfoundation/artwork-template/blob/main/INSTRUCTIONS.md).
 
 > [!NOTE]
 > Please ensure that your artwork is appropriately cropped to reduce unnecessary whitespace.
@@ -19,7 +19,8 @@ Specific artwork versions include:
 - Stacked - These are stacked logos like roundels or others in or near a 1:1 format. They typically contain the project name at the bottom and the icon at the top.
 - Icon - These are icons for use in e.g. toolbars. Icons are often simplified versions of the stacked logos.
 
-## License
+# License
 
-All artwork in this repo is made available under the Linux Foundation trademark
-usage guidelines found [here](https://www.linuxfoundation.org/hubfs/lfeu_policies_exhibitb_051024b.pdf?hsLang=en) and [here](https://www.linuxfoundation.org/legal/trademark-usage/).
+License details are available in the [LICENSE.md](LICENSE.md) file.
+
+Questions? Please email [support@neonephos.org](mailto:support@neonephos.org).

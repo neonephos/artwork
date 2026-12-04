@@ -1,7 +1,6 @@
 title: NeoNephos Foundation Artwork
 description: >-
   Logos and artwork for NeoNephos Foundation and it's hosted projects
-baseurl: "/"
 
 # Settings
 favicon: other/neonephos-foundation/icon/color/neonephos-foundation-icon-color.png
@@ -33,6 +32,10 @@ defaults:
 # don't touch ;-)
 readme_index:
   with_frontmatter: true
-plugins:
-  - jekyll-remote-theme
-remote_theme: jmertic/artwork-template
+theme: artwork-template
+exclude:
+  - vendor
+  - node_modules
+  - Gemfile
+  - Gemfile.lock
+  - lfess-artwork
