@@ -6,10 +6,6 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    # The action commits the refreshed artwork and opens a pull request for it.
-    permissions:
-      contents: write
-      pull-requests: write
     steps:
       - uses: jmertic/lfx-tac-actions@13097c41322c4d3b77ff202c67eb4de5e1a9439b # 20261123
         with:
