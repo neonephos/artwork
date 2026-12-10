@@ -9,22 +9,25 @@ header_logo: other/neonephos-foundation/horizontal/white/neonephos-foundation-ho
 github_repo: https://github.com/neonephos/artwork
 theme_color_1: 0f6bff
 theme_color_2: 0f6bff
+#ga_tracking_id: 360578303
+
 # categories of logos, for grouping on main logo page. Must match level: in front matter of each logoset README.md file
 logo_categories:
   - Projects
   - Other Artwork
-#ga_tracking_id: 360578303
+  - Archived
 
+# maps each directory to a category and level by default so you don't need to specific this in each one; can be overriden however in each directory's README.md file frontmatter
 defaults:
   - scope:
-      path: "other"     # directory (relative to site root)
-      type: "pages"    # usually "pages"
+      path: "other"
+      type: "pages"
     values:
       layout: "logos"
       level: "Other Artwork"
   - scope:
-      path: "projects"     # directory (relative to site root)
-      type: "pages"    # usually "pages"
+      path: "projects"
+      type: "pages"
     values:
       layout: "logos"
       level: "Projects"
@@ -39,3 +42,4 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - lfess-artwork
+  - scripts
