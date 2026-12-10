@@ -8,7 +8,7 @@ Since this repo represents the "source of truth", some external dependencies may
 
 ## Instructions
 
-Instructions for adding/updating artwork can be found [here](https://github.com/jmertic/artwork-template/blob/main/INSTRUCTIONS.md).
+Instructions for adding/updating artwork can be found [here](https://github.com/linuxfoundation/artwork-template/blob/main/INSTRUCTIONS.md).
 
 > [!NOTE]
 > Please ensure that your artwork is appropriately cropped to reduce unnecessary whitespace.
