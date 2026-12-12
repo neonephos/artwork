@@ -1,7 +1,5 @@
-GIT
-  remote: https://github.com/linuxfoundation/artwork-template.git
-  revision: f3d2552ff8e5e37494ae465885600cb4d5b576d2
-  branch: main
+PATH
+  remote: ../artwork-template
   specs:
     artwork-template (20261210)
       jekyll (>= 3.9, < 5.0)
