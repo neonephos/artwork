@@ -1,15 +1,16 @@
-title: NeoNephos Foundation Artwork
-description: >-
-  Logos and artwork for NeoNephos Foundation and it's hosted projects
-
 # Settings
+project_name: NeoNephos Foundation
 favicon: other/neonephos-foundation/icon/color/neonephos-foundation-icon-color.png
 primary_logo: other/neonephos-foundation/horizontal/color/neonephos-foundation-horizontal-color.svg
 header_logo: other/neonephos-foundation/horizontal/white/neonephos-foundation-horizontal-white.svg
 github_repo: https://github.com/neonephos/artwork
 theme_color_1: 0f6bff
 theme_color_2: 0f6bff
-#ga_tracking_id: 360578303
+contact_email: support@neonephos.org
+font_stylesheet: "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+font_heading: 'Inter, ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"'
+font_body: 'Inter, ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"'
+entity: Linux Foundation Europe
 
 # categories of logos, for grouping on main logo page. Must match level: in front matter of each logoset README.md file
 logo_categories:
@@ -36,10 +37,13 @@ defaults:
 readme_index:
   with_frontmatter: true
 theme: artwork-template
+sass:
+  style: compressed
 exclude:
-  - vendor
-  - node_modules
   - Gemfile
   - Gemfile.lock
-  - lfess-artwork
-  - scripts
+  - scripts/
+  - .githooks/
+  - .pre-commit-config.yaml
+  - .rubocop.yml
+  - vendor/
