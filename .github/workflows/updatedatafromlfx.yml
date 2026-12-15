@@ -6,7 +6,6 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    # The action commits the refreshed artwork and opens a pull request for it.
     permissions:
       contents: write
       pull-requests: write
